@@ -1,0 +1,5 @@
+{
+  "mensaje": "Incidencia registrada",
+  "tipo": "Basura en la calle",
+  "descripcion": "Se reporta acumulacion de residuos en la esquina principal del barrio."
+}

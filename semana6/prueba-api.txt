@@ -1,0 +1,7 @@
+El servidor respondió con un objeto JSON confirmando la recepción de los datos:
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+Esto demuestra que la ruta /registro procesa correctamente las peticiones POST y devuelve la información enviada por el cliente.
